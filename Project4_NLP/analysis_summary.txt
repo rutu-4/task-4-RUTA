@@ -1,0 +1,3 @@
+# Analysis
+
+The provided dataset contained e-commerce order information rather than text reviews, so the project was adapted to a supervised machine learning task. Missing values in the `CouponCode` column were filled, date features (year, month, and day) were extracted, and categorical variables were encoded numerically. A Random Forest classifier was trained to predict the `OrderStatus` of each order. The model achieved an accuracy of approximately **21.7%** on the test set. Although the predictive performance is modest, the project demonstrates the complete data science workflow: data cleaning, feature engineering, model training, and evaluation.
